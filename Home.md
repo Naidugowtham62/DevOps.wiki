@@ -1,17 +1,17 @@
 # March 18th
 
-# DevOps  [*To know more about DevOps click upon me :)*](https://about.gitlab.com/topics/devops/#dev-ops-defined)
+# DevOps  [**To know more about DevOps click upon me :)**](https://about.gitlab.com/topics/devops/#dev-ops-defined)
 
 - DevOps combines development (Dev) and operations (Ops) to increase the efficiency, speed, and security of software development and delivery compared to traditional processes. A more nimble software development lifecycle results in a competitive advantage for businesses and their customers.
 
 ![image](https://github.com/user-attachments/assets/2908912b-5ee3-4244-a15e-b6bc91ba41de)
 
 
-*One of the major areas of DevOps is building and maintaining Pipelines*
+**One of the major areas of DevOps is building and maintaining Pipelines**
 
 
 
-*CI/CD Pipelines are supposed to*
+**CI/CD Pipelines are supposed to**
 - Build package
 - Deploy Application in various environments
 - Run the Automated Tests for each environment and Generate Reports
@@ -40,7 +40,7 @@
 
 
 ### Generations of Version Control Systems
-*Client Server:*
+**Client Server:**
 #### Examples:
 - Subversion
 - TFS
@@ -78,7 +78,7 @@
 ### Git Basic configuration
 
 - This configuration is done to set username and email id of the author
-- git config --global user.name "<your-username>"
+- git config --global [user.name](http://user.name/) "<your-username>"
 - git config --global user.email "<your-email>"
 - Our current focus areas
 
@@ -108,11 +108,11 @@
 
 - This is area where the changes can be staged to be part of a commit
 
-*Other things to know*
+**Other things to know**
 
-- *log:* This represents the history of the repo.
-- *status:* This command represents what is your current status. For git the ideal status is working tree == local repo
-- *Tracked and Untracked files:* Tracked files represent the files which were part of any commit i.e. they are part of git repo, whereas untracked files are not part of the repo yet.
+- **log:** This represents the history of the repo.
+- **status:** This command represents what is your current status. For git the ideal status is working tree == local repo
+- **Tracked and Untracked files:** Tracked files represent the files which were part of any commit i.e. they are part of git repo, whereas untracked files are not part of the repo yet.
 
 
 # March 22
@@ -139,22 +139,22 @@
 - According to our understanding so far, A branch points to the latest commit
 
 
-*Commands used*
+**Commands used**
 
-
+```
 git log
 git status
 git log --oneline
 git restore --staged <file path>
-
+```
 
 ![image](https://github.com/user-attachments/assets/97457670-6fd4-4fdb-bae2-1ce17f32f155)
 
 - Git internally uses SHA1 hash for everything
 
-- *Commit:* This is hash of changes, parent commit, author, date time, message
+- **Commit:** This is hash of changes, parent commit, author, date time, message
 
-*For git*
+**For git**
 
 - file: blob
 - folder: tree
@@ -163,17 +163,17 @@ git restore --staged <file path>
 
 ### Git Contd..
 
-*To Staging Area*
+**To Staging Area**
 
 - Add all changes git add -A
 - Add only modified files but not untracked
 
-*ignoring files*
+**ignoring files**
 
 - To ignore certain files, in the root folder of repository create a file called as .gitignore
 - To remove all untracked files from working tree git clean -fd .
 
-*Git branch*
+**Git branch**
 
 - [Refer Here](https://www.atlassian.com/git/tutorials/using-branches) for docs
 - Branch always points to latest commit on it
@@ -225,15 +225,15 @@ git restore --staged <file path>
 
 - Always check out to destination branch (branch which wants changes)
 
-
+```
 git checkout <destination-branch-name>
-
+```
 
 - Execute the command to merge from the source branch (branch from which changes are requrired)
 
-
+```
 git merge <source-branch>
-
+```
 
 ### Fast Forward Merge
 
@@ -261,7 +261,7 @@ git merge <source-branch>
 
 - [Refer Here](https://www.atlassian.com/git/tutorials/rewriting-history/git-rebase) for docs.
 
-- *Commands:*
+- **Commands:**
       - checkout to destination or target branch git checkout <destination-branch-name>
       - rebase from source branch git rebase <source-branch>
 
@@ -439,7 +439,7 @@ git merge <source-branch>
 
 ### Running Applications
 #### Categorization
-- Compiled: executable with no extra installation 
+- Compiled: executable with no extra installation
     - C
     - C++
     - Golang
@@ -485,29 +485,29 @@ git merge <source-branch>
 
 - Install openjdk 17
 
-sudo apt install openjdk-17-jdk -y
+```sudo apt install openjdk-17-jdk -y```
 
 - Install [maven](https://maven.apache.org/)
 
-sudo apt install maven -y
-
-
+```sudo apt install maven -y
+```
+```
 mvn --version
 Simple maven commands mvn <goal>
-
+```
 - Simple maven commands mvn <goal>
-
+```
 mvn compile
 mvn test
 mvn package
-
+```
 
 - Conventions:
      - [pom.xml](https://maven.apache.org/guides/introduction/introduction-to-the-pom.html) file is required in the root directory of the project
      - [Folder structure](https://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html)
 - We have created a pom.xml file with following content
 
-
+```
 <?xml version="1.0" encoding="UTF-8"?>
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
@@ -530,7 +530,7 @@ mvn package
     </dependencies>
 
 </project>
-
+```
 
 - We have created the folder structure src/main/java
 ![image](https://github.com/user-attachments/assets/2498f7a5-
@@ -545,14 +545,14 @@ mvn package
 
 - Projects skeleton or structure can be created using archetypes
 
-
+```
 mvn archetype:generate \
   -DgroupId=io.learningthoughts \
   -DartifactId=generated \
   -DarchetypeArtifactId=maven-archetype-quickstart \
   -DarchetypeVersion=1.5 \
   -DinteractiveMode=false
-
+```
 
 # April 4
 
@@ -599,7 +599,7 @@ mvn archetype:generate \
 #### Activity: Build a Java Project which has maven wrapper
 - This project requires jdk 17 and maven 3.9.9
 
-./mvnw package
+```./mvnw package```
 
 ### Gradle
 - This was introduced by google for building andriod projects
@@ -611,11 +611,11 @@ mvn archetype:generate \
 
 | Task             | Maven Command              | Gradle Command          |
 |------------------|----------------------------|--------------------------|
-| Clean            | mvn clean                | ./gradlew clean        |
-| Compile          | mvn compile              | ./gradlew build        |
-| Run Tests        | mvn test                 | ./gradlew test         |
-| Package JAR      | mvn package              | ./gradlew jar          |
-| Add Dependencies | Edit pom.xml             | Edit build.gradle      |
+| Clean            | `mvn clean`                | `./gradlew clean`        |
+| Compile          | `mvn compile`              | `./gradlew build`        |
+| Run Tests        | `mvn test`                 | `./gradlew test`         |
+| Package JAR      | `mvn package`              | `./gradlew jar`          |
+| Add Dependencies | Edit `pom.xml`             | Edit `build.gradle`      |
 
 
 
@@ -632,11 +632,11 @@ mvn archetype:generate \
 - To install node and npm i prefer [nvm](https://github.com/nvm-sh/nvm?tab=readme-ov-file#install--update-script)
 - Basic steps: Navigate to package.json to find out scripts
 - Generally
-
+```
 npm install
 npm run build
 npm run test
-
+```
 
 - There are other alternatives like npx, yarn etc…
 ![image](https://github.com/user-attachments/assets/8eb9e8cb-89c6-4c20-93b0-c7a321e9677e)
@@ -732,40 +732,40 @@ npm run test
     - list/array
     - map/object
 - Text
-
+```
 title: Court
 title: "Court"
 title: 'Court'
-
+```
 
 - numbers
-
+```
 duration: 149
 rating: 9.5
-
+```
 
 - boolean
-
+```
 imax: false
 imax: no
-
+```
 
 - list or array
-
+```
 cast: ["Priyadarshi", "Harsh", "Shivaji"]
 cast:
 - Priyadarshi
 - Harsh
 - Shivaji
-
+```
 
 - map/dictionary/object:
 - Crew:
-
+```
   director: Ram Jagadeesh
   producer: Nani
   music: Vijay
-
+```
 
 - complete yaml
 ---
@@ -811,7 +811,7 @@ Crew:
   music: A.R Rehman
 
 - If we want some one to fill the movie we define fields and types
-
+```
 title: <text>
 duration: <number>
 ratings: <number>
@@ -823,7 +823,7 @@ Crew:
 director: <text>
 producer: <text>
 music: <text>
-
+```
 
 ### Understanding Azure DevOps Pipeline Concepts
 - pipeline structure (First Version)
@@ -883,14 +883,14 @@ steps:
 
 
 - Pipeline generated in last session
-- trigger: 
+- trigger:
     - main
 - pool:
     - vmImage: ubuntu-latest
 
 - steps:
 - task: Maven@3
- 
+```
 inputs:
     mavenPomFile: 'pom.xml'
     mavenOptions: '-Xmx3072m'
@@ -900,7 +900,7 @@ inputs:
     publishJUnitResults: true
     testResultsFiles: '**/surefire-reports/TEST-*.xml'
     goals: 'package'
-
+```
 
 # April 8
 
@@ -931,16 +931,16 @@ inputs:
     - Where is decided by pool section
     - when is decided by triggers
 - Manual step
-
+```
 git clone <url>
 cd <folder>
 mvn package
-
+```
 - When: whenver any change is pushed to main branch
 - Where: ON a self hosted agent
 - [Refer Here](https://github.com/dummyrepos/Spc-ado-march25/commit/721e681e4259e7593302d2f1a1a1c38db15219cb) for the first pipeline
 
-
+```
 name: spring-pet-clinic
 name: spring-pet-clinic
 
@@ -967,7 +967,7 @@ steps:
       mavenPOMFile: 'pom.xml'
       goals: 'package'
       testResultsFiles: '**/surefire-reports/TEST-*.xml'
-
+```
 
 - [Refer Here](https://github.com/dummyrepos/Spc-ado-march25/commit/ddcd0c09c90439ca8514d2c73190913d83b936c4) for the changes with task
 
