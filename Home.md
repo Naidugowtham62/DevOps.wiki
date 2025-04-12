@@ -16,7 +16,6 @@
 - Deploy Application in various environments
 - Run the Automated Tests for each environment and Generate Reports
 
-![image](https://github.com/user-attachments/assets/554bc1b1-e9d0-4626-a2d3-af0b6a113db5)
 
 
 ### Preview Terms
@@ -975,3 +974,46 @@ steps:
 - A step is an activity in azure devops pipeline.
 - [Azure DevOps Steps types](https://learn.microsoft.com/en-us/azure/devops/pipelines/yaml-schema/steps?view=azure-pipelines#list-types)
 - [Azure DevOps Tasks](https://learn.microsoft.com/en-us/azure/devops/pipelines/tasks/reference/?view=azure-pipelines)
+
+# 09/Apr/2025
+
+- Pull requests (Merge Requests) PR
+ - Directly allowing push to the branches might lead to failure propagations.
+ - To ensure that the each change is reviewed and the tests are passing, we use pull requests
+
+![image](https://github.com/user-attachments/assets/79767bef-26d2-4a1e-b5d0-bb3a29b8447a)
+
+[Azure DevOps PRs](https://learn.microsoft.com/en-us/azure/devops/repos/git/about-pull-requests?view=azure-devops)
+
+### Watch classroom video for creating PRs
+- Next Steps:
+ - elaborate pipelines for
+- PR:
+  - build
+  - unit test
+  - packaging
+  - code analysis
+  - Jenkins training
+- Branch:
+  - build
+  - unit test
+  - packaging
+  - code analysis
+  - Functional tests
+
+# 10/Apr/2025
+
+## CI strategy
+
+- We have following usecases
+    - Developers create PRs
+    - PRs getting merged into development branch
+    - Tester need to test the application
+    - Unit tests, smoke tests, Sanity Test => every change (Day Builds)
+    - System Tests => Happen once in a day which combines all of the development activtity (Night Builds)Jenkins training
+
+![image](https://github.com/user-attachments/assets/209c4ff6-aa00-468f-8f9a-9b83e8a9014c)
+
+
+ 
+
